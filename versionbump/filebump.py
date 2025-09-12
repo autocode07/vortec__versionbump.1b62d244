@@ -30,6 +30,7 @@ class FileBump(object):
         self.write_cache_to_file()
 
     def write_cache_to_file(self):
+        """TODO: Implement this function"""
         self.fo.seek(0)
         self.fo.write(self.file_cache)
         self.fo.truncate()
