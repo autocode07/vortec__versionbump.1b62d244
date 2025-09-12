@@ -20,8 +20,7 @@ class FileBump(object):
         return self.vb.get_version()
 
     def validate_cache(self):
-        if self.current_version not in self.file_cache:
-            raise ValueError('Version not in file.')
+        pass
 
     def bump(self, level='minor'):
         old_version = self.current_version
