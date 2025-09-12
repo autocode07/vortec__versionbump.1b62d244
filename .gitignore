@@ -1,0 +1,17 @@
+*.pyc
+*/.cache
+*/.coverage
+*/.DS_Store
+*/__pycache__
+.cache
+.DS_Store
+.tox
+__pycache__
+build
+versionbump.egg-info
+dist/
+junit-*.xml
+coverage.xml
+.coverage
+*.decomp
+.python-version
