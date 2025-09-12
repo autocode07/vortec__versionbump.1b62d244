@@ -68,12 +68,6 @@ class VersionBump(object):
         bump = self._bump_pre if level == 'pre' else self._bump
         bump(level, label)
 
-    def zeroize_after_level(self, base_level):
-        """ Set all levels after ``base_level`` to zero. """
-        index = _LEVELS.index(base_level) + 1
-        for level in _LEVELS[index:]:
-            self.version_info[level] = 0
-
     def remove_pre_release(self):
         """ Remove pre release attributes. """
         self.version_info['label'] = None
