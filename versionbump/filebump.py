@@ -17,7 +17,8 @@ class FileBump(object):
 
     @property
     def current_version(self):
-        return self.vb.get_version()
+        """TODO: Implement this function"""
+        return str(self.vb)
 
     def validate_cache(self):
         if self.current_version not in self.file_cache:
