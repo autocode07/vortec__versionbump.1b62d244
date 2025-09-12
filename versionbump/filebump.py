@@ -24,10 +24,11 @@ class FileBump(object):
             raise ValueError('Version not in file.')
 
     def bump(self, level='minor'):
+        """TODO: Implement this function"""
         old_version = self.current_version
         self.vb.bump(level)
-        self.replace_version_in_cache(old_version, self.current_version)
-        self.write_cache_to_file()
+        new_version = self.current_version
+        self.replace_version_in_cache(old_version, new_version)
 
     def write_cache_to_file(self):
         self.fo.seek(0)
